@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="0" revision="9" build="328"/>
+    <region id="ActionResourceDefinitions">
+        <node id="root">
+            <children>
+                <node id="ActionResourceDefinition">
+                    <attribute id="Description" type="TranslatedString" handle="hc19f82a1g2141g47c2ga9f9g63a06d0e504b" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h55c90556g5359g4c8cg864fg46be7e5d437c" version="1"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="FT_BloodFrenzyCharge"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="IsSpellResource" type="bool" value="false"/>
+                    <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
+                    <attribute id="UUID" type="guid" value="a7466159-b533-420c-978b-d0e27c2e0d8a"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="Description" type="TranslatedString" handle="h86305beeg62b7g4c91ga9e1g6f59066710b8" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h859e9e7bg84bbg458dga3deg0f01a5d8ba1e" version="1"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="FT_BloodShroudCharge"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="IsSpellResource" type="bool" value="false"/>
+                    <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
+                    <attribute id="UUID" type="guid" value="602d9148-0915-4f0f-9f93-49bb70c51248"/>
+                </node>
+                <node id="ActionResourceDefinition">
+                    <attribute id="Description" type="TranslatedString" handle="hfbc6bd27g521bg4aabg9fc6gcbc2af5446c9" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h456cc830g13cfg44eaga3b3gad32fb066f9d" version="1"/>
+                    <attribute id="MaxLevel" type="uint32" value="0"/>
+                    <attribute id="Name" type="FixedString" value="FT_BloodMistCharge"/>
+                    <attribute id="ReplenishType" type="FixedString" value="Rest"/>
+                    <attribute id="IsSpellResource" type="bool" value="false"/>
+                    <attribute id="ShowOnActionResourcePanel" type="bool" value="true"/>
+                    <attribute id="UUID" type="guid" value="84fd329f-73e9-41a5-86b8-31ddaf096122"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>
