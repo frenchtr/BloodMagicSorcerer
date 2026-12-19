@@ -16,7 +16,27 @@ local pendingSiphon = {}
 local frenzyTarget = {}
 local lastSpell = {}
 local spBefore = {}
+local metamagicAtCast = {}
 local shroudOwners = {}
+
+local TOGGLE_STATUS = {
+    FT_BloodMagic = "FT_BLOOD_MAGIC",
+    FT_BloodSiphon = "FT_BLOOD_SIPHON",
+    FT_BloodPulse = "FT_BLOOD_PULSE",
+    FT_BloodFrenzy = "FT_BLOOD_FRENZY_TOGGLE",
+    FT_Hemomancer = "FT_HEMOMANCER",
+}
+
+local METAMAGIC = {
+    "Metamagic_Careful",
+    "Metamagic_Distant",
+    "Metamagic_Extended",
+    "Metamagic_Heightened",
+    "Metamagic_Quickened",
+    "Metamagic_Subtle",
+    "Metamagic_Twinned",
+    "Metamagic_Empowered",
+}
 
 local function entity(guid)
     local ok, e = pcall(Ext.Entity.Get, guid)
@@ -36,24 +56,57 @@ local function hasPassive(char, passive)
     return Osi.HasPassive(char, passive) == 1
 end
 
-local function isToggled(char, passive)
+local function passiveIsOn(char, passive)
     if not hasPassive(char, passive) then
         return false
     end
     local e = entity(char)
-    local container = e and (e.PassiveContainer or e.ServerPassiveContainer)
-    if container and container.Passives then
-        for _, p in pairs(container.Passives) do
-            local id = p.PassiveId or p.Passive or p.Id
-            if id == passive then
-                if p.ToggledOn == nil then
-                    return true
-                end
-                return p.ToggledOn and true or false
+    local ok, container = pcall(function()
+        if not e then return nil end
+        return e.PassiveContainer or (e.GetComponent and e:GetComponent("PassiveContainer"))
+    end)
+    if not ok or not container or not container.Passives then
+        return false
+    end
+    for _, p in pairs(container.Passives) do
+        local id = p.PassiveId or p.Passive or p.Id
+        if id == passive then
+            return p.ToggledOn == true or p.ToggledOn == 1
+        end
+    end
+    return false
+end
+
+local function isToggled(char, passive)
+    local status = TOGGLE_STATUS[passive]
+    if status then
+        return hasPassive(char, passive) and Osi.HasActiveStatus(char, status) == 1
+    end
+    return passiveIsOn(char, passive)
+end
+
+local function metamagicActive(char)
+    for _, passive in ipairs(METAMAGIC) do
+        if passiveIsOn(char, passive) then
+            return true
+        end
+    end
+    return false
+end
+
+local function statContains(value, needle)
+    local kind = type(value)
+    if kind == "string" then
+        return value:find(needle, 1, true) ~= nil
+    end
+    if kind == "table" then
+        for key, child in pairs(value) do
+            if statContains(key, needle) or statContains(child, needle) then
+                return true
             end
         end
     end
-    return true
+    return false
 end
 
 local function sorcererLevel(char)
@@ -122,10 +175,16 @@ end
 local function spellSlotLevel(spell)
     local stat = spellStat(spell)
     if not stat then return 0 end
-    local costs = tostring(stat.UseCosts or "")
-    local level = costs:match("SpellSlot:(%d+)") or costs:match("Level(%d+)SpellSlot")
-    if level then return tonumber(level) end
-    if costs:find("SpellSlotsGroup") or costs:find("SpellSlot") then
+    local costs = stat.UseCosts
+    if type(costs) == "string" then
+        local level = costs:match("SpellSlot:(%d+)") or costs:match("Level(%d+)SpellSlot")
+        if level then return tonumber(level) end
+        if costs:find("SpellSlotsGroup") or costs:find("SpellSlot") then
+            return tonumber(stat.Level) or 0
+        end
+        return 0
+    end
+    if statContains(costs, "SpellSlot") or statContains(costs, "SpellSlotsGroup") then
         return tonumber(stat.Level) or 0
     end
     return 0
@@ -141,9 +200,9 @@ end
 local function isDamagingSpell(spell)
     local stat = spellStat(spell)
     if not stat then return false end
-    local props = tostring(stat.SpellProperties or "")
-    local rolls = tostring(stat.SpellRoll or "")
-    return props:find("DealDamage") ~= nil or rolls:find("Attack") ~= nil
+    return statContains(stat.SpellProperties, "DealDamage")
+        or statContains(stat.SpellSuccess, "DealDamage")
+        or statContains(stat.SpellRoll, "Attack")
 end
 
 local function belowHalf(char)
@@ -228,11 +287,28 @@ local function refreshCharges(char)
 end
 
 local function captureSp(caster)
-    spBefore[caster] = resource(caster, "SorceryPoint", 0)
+    if spBefore[caster] == nil then
+        spBefore[caster] = resource(caster, "SorceryPoint", 0)
+    end
+    if metamagicAtCast[caster] == nil then
+        metamagicAtCast[caster] = metamagicActive(caster)
+    end
+end
+
+local function syncToggleStatuses(char)
+    if not char then return end
+    for passive, status in pairs(TOGGLE_STATUS) do
+        local on = hasPassive(char, passive) and passiveIsOn(char, passive)
+        local active = Osi.HasActiveStatus(char, status) == 1
+        if on and not active then
+            Osi.ApplyStatus(char, status, -1.0, 1, char)
+        end
+    end
 end
 
 local function onUsingSpell(caster, spell)
     if not caster or not spell then return end
+    syncToggleStatuses(caster)
     lastSpell[caster] = spell
     if isToggled(caster, "FT_BloodSiphon") then
         local slot = spellSlotLevel(spell)
@@ -265,28 +341,16 @@ local function settleSiphon(caster, spell)
 end
 
 local function settleMetamagic(caster, spell)
-    if not isToggled(caster, "FT_BloodMagic") then return end
     local before = spBefore[caster]
+    local metamagic = metamagicAtCast[caster]
     spBefore[caster] = nil
+    metamagicAtCast[caster] = nil
+    if not isToggled(caster, "FT_BloodMagic") then return end
     if before == nil then return end
     local after = resource(caster, "SorceryPoint", 0)
     local spent = before - after
     if spent <= 0 then return end
-    local metamagic = spell and tostring(spell):find("Metamagic") ~= nil
-    if not metamagic then
-        local e = entity(caster)
-        local container = e and e.PassiveContainer
-        if container and container.Passives then
-            for _, p in pairs(container.Passives) do
-                local id = tostring(p.PassiveId or "")
-                if id:find("Metamagic") and p.ToggledOn then
-                    metamagic = true
-                    break
-                end
-            end
-        end
-    end
-    if not metamagic then return end
+    if not metamagic and not (spell and tostring(spell):find("Metamagic")) then return end
     local cost = spent * 2
     if canPay(caster, cost) then
         addResource(caster, "SorceryPoint", spent, 0)
@@ -316,6 +380,7 @@ Ext.Osiris.RegisterListener("UsingSpellOnTarget", 6, "after", function(caster, t
 end)
 
 Ext.Osiris.RegisterListener("CastedSpell", 5, "after", function(caster, spell)
+    syncToggleStatuses(caster)
     settleSiphon(caster, spell)
     settleMetamagic(caster, spell)
 
@@ -452,6 +517,7 @@ end)
 
 Ext.Osiris.RegisterListener("LeveledUp", 1, "after", function(character)
     refreshCharges(character)
+    syncToggleStatuses(character)
 end)
 
 print("[BloodMagicSorcerer] server script loaded")
