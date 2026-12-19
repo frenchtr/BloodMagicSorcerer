@@ -18,7 +18,7 @@
   <content contentuid="ha795a6edg6444g453cgb0c9gc39377bf912f" version="1">Hemomancer</content>
   <content contentuid="h7b0c46e7gf93dg49e1g9be9gce439524976f" version="1">When you cast a spell using Blood Siphon, you may empower it. Damage spells deal extra damage based on spell level. The hit point cost still cannot be reduced.</content>
   <content contentuid="hd40b5db3g5176g46a9g9915ge581ed461ac3" version="1">Blood Mist</content>
-  <content contentuid="h25e69404g8cd0g4380gbdb4g8ca3949b17fe" version="1">As a bonus action, once per long rest, you resist all damage and gain a fly speed of 9 m for 1 minute. You can still cast.</content>
+  <content contentuid="h25e69404g8cd0g4380gbdb4g8ca3949b17fe" version="1">As a bonus action, once per long rest, you become a blood mist as Gaseous Form, resist all damage, and can still cast, for 1 minute.</content>
   <content contentuid="h94c1c135g4653g41c4g875dg6c0bd20166f2" version="1">Blood Magic</content>
   <content contentuid="hd7c6bce1g43bdg4e68gb277gc26305e625d0" version="1">Toggle on to spend 2 hit points per sorcery point instead of spending sorcery points on Metamagic. You cannot choose this if it would bring you to 0 hit points.</content>
   <content contentuid="h7313a30fgd10cg45d5g8272gc4c7b07d07da" version="1">Blood Sacrifice</content>
@@ -48,7 +48,7 @@
   <content contentuid="h92638bb7g6f8dg4ee4gb2e4ge2a3b7855621" version="1">Hemomancer</content>
   <content contentuid="he348b1b9g5719g42e6g8a08g3136de07e4a7" version="1">Toggle on. When you cast a spell using Blood Siphon, damage spells deal +1 per spell level at 1st through 3rd, +2 at 4th through 6th, and +3 at 7th through 9th. The hit point cost still cannot be reduced.</content>
   <content contentuid="h80084a0fga333g40a1g9950g427d81293365" version="1">Blood Mist</content>
-  <content contentuid="hf43e352dg38e2g40ccgac03g7e75057ce320" version="1">Bonus action, once per long rest. For 1 minute you resist all damage and gain a fly speed of 9 m. You can still cast.</content>
+  <content contentuid="hf43e352dg38e2g40ccgac03g7e75057ce320" version="1">Bonus action, once per long rest. For 1 minute you become a blood mist as Gaseous Form, resist all damage, and can still cast.</content>
   <content contentuid="heaac0f0cgd2f5g4015ga179gc2ee9f434663" version="1">Blood Transfusion</content>
   <content contentuid="ha9e480e0g56ddg46ffgb3b9gfc95b002c343" version="1">Touch a creature. It regains hit points equal to your sorcerer level, and you lose the same amount. This cannot reduce you to 0.</content>
   <content contentuid="h53dbca6cgb062g424fg82afgc2e1d1b9f6a1" version="1">Blood Alacrity</content>
@@ -56,13 +56,13 @@
   <content contentuid="h34c66f17g7789g40ecg8240gb3e1c5edb686" version="1">Blood Shroud</content>
   <content contentuid="hc128e47fg049bg42dcg8e52g6ccaf0785eb0" version="1">For 1 minute you resist all damage. A creature that starts its turn within 1.5 m takes necrotic damage equal to your sorcerer level.</content>
   <content contentuid="h2a20292fg93e9g4b4cg9bd4g6d62b480e584" version="1">Blood Mist</content>
-  <content contentuid="h32798b0agdb81g4f09gaa2cg63343b46c991" version="1">For 1 minute you resist all damage and gain a fly speed. You can still cast.</content>
+  <content contentuid="h32798b0agdb81g4f09gaa2cg63343b46c991" version="1">For 1 minute you become a blood mist as Gaseous Form, resist all damage, and can still cast.</content>
   <content contentuid="h00771244g0db0g490dg8e3fg5cf72b14d67b" version="1">Blood Frenzy</content>
   <content contentuid="hd771b416g04c7g4c19g9fe4gbbc84ad1d716" version="1">Weapon attacks against the marked creature have advantage and deal extra damage equal to your Charisma modifier. You resist nonmagical bludgeoning, piercing, and slashing.</content>
   <content contentuid="hc329f019g3afag450bgb635gcca207e34fb9" version="1">Blood Shroud</content>
   <content contentuid="hd3c24c4cge4c5g4423g9951g31200da11b78" version="1">You resist all damage. Creatures that start their turn within 1.5 m take necrotic damage equal to your sorcerer level.</content>
   <content contentuid="hb45ecc24gf1a5g4450g86c7ga9ffb5ed3cba" version="1">Blood Mist</content>
-  <content contentuid="h606e7dfbg582cg4f2eg8d42gf046c348f5de" version="1">You resist all damage and can fly. You can still cast.</content>
+  <content contentuid="h606e7dfbg582cg4f2eg8d42gf046c348f5de" version="1">You are a blood mist as Gaseous Form. You resist all damage and can still cast.</content>
   <content contentuid="h55c90556g5359g4c8cg864fg46be7e5d437c" version="1">Blood Frenzy</content>
   <content contentuid="hc19f82a1g2141g47c2ga9f9g63a06d0e504b" version="1">Uses of Blood Frenzy remaining.</content>
   <content contentuid="h859e9e7bg84bbg458dga3deg0f01a5d8ba1e" version="1">Blood Shroud</content>

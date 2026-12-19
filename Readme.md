@@ -7,8 +7,8 @@ This workspace is unpacked mod data. It has not been packed or tested in the gam
 ## Scope
 
 - One subclass of vanilla Sorcerer, chosen at sorcerer level 1.
-- Features through level 20. Levels 13-20 need a level-curve mod. These rows were written as subclass progressions, not against one named curve mod.
-- Script Extender is required. Compatibility Framework and Community Library are required for subclass coexistence on PC.
+- Features through level 20. Levels 13-20 are written against Expansion. Subclass rows use this subclass `TableUUID`, `ProgressionType` 1, and the ClassDescription `Name`, which is how Expansion registers its own subclass progressions. Expansion owns the Sorcerer class 13-20 curve. This mod does not overwrite those class rows.
+- Script Extender is required. Compatibility Framework inserts this subclass from `ParentGuid` on the Sorcerer ClassDescription. Community Library is required because Compatibility Framework requires it.
 
 ## Features
 
@@ -33,11 +33,12 @@ These points are BG3 or spec limits. The design was not rewritten to hide them.
 - Level 1 Blood Sacrifice says Hemomancer costs are halved below half HP. Blood Siphon is the level 3 HP-for-slot feature. The half-HP rule applies to those HP costs, and does not apply while Hemomancer empowerment is toggled, because level 18 says that hit point cost still cannot be reduced.
 - BG3 cannot abort a spell after `UsingSpell`. If Blood Siphon cannot be paid, the slot is refunded and a notice is shown. The cast may already have resolved.
 - Surprise cause is not always attributed to one creature. Blood Sense clears `SURPRISED` only when the cause has blood.
-- Vanilla Flight uses an 18 m fly action. Blood Mist grants that Flight action and resist-all for 1 minute. A separate 9 m fly speed is not a vanilla movement mode.
+- Vanilla Gaseous Form blocks spellcasting with `BlockSpellCast()`. Blood Mist uses the Gaseous Form creature, template, and polymorph rules, and leaves that cast block off so the spec's "you can still cast" rule stays in the data. The mist creature's own spell list may still hide the sorcerer's spells. That was not tested in game.
+- Blood Mist resists all damage, as the spec says. Vanilla Gaseous Form resists only nonmagical damage.
 - Blood Frenzy advantage on weapon attacks against the marked creature is applied as extra Charisma-modifier damage in script. A per-target Advantage boost is not a vanilla status field.
 - Icons in this workspace are placeholder PNGs. Toolkit Convert UI Assets or an equivalent DDS pass is still required.
 - `RequiredVersion` 29 is the sample value in the current Script Extender API docs. No extender was installed here to confirm the live version.
-- Compatibility Framework and Community Library `Version64` values were copied from those projects' GitHub `meta.lsx` files, which may lag the Nexus paks.
+- Compatibility Framework, Community Library, and Expansion `Version64` values were copied from those projects' GitHub `meta.lsx` files. Expansion's GitHub meta may lag the Nexus pak.
 
 ## Requirements
 
@@ -46,18 +47,20 @@ Required on PC:
 1. Baldur's Gate 3 Script Extender
 2. Community Library
 3. Compatibility Framework
-4. A level-curve mod for levels 13-20
+4. Expansion Level 13-20
+5. Mod Configuration Menu, because Expansion requires it
 
 Optional:
 
 - Other sorcerer subclass mods, if Compatibility Framework is installed
 
-Not used:
+Not used by this subclass itself:
 
 - ImprovedUI
 - Mod Fixer
-- MCM
 - 5e Spells
+
+MCM is required only because Expansion requires it.
 
 ## Install
 
@@ -65,17 +68,19 @@ Not used:
 2. Convert localization XML to `.loca` if the packer does not do that.
 3. Put the `.pak` in `%LOCALAPPDATA%/Larian Studios/Baldur's Gate 3/Mods`.
 4. In BG3 Mod Manager, import the pak, enable it, and export the load order.
-5. Load Community Library first, this mod next, and Compatibility Framework last.
+5. Load Community Library and Expansion first, this mod next, and Compatibility Framework last.
 
 Do not install mid-save without a backup. Respec after progression changes.
 
 ## Load order
 
 1. Community Library
-2. Level-curve mod, if used
-3. Blood Magic Sorcerer
-4. Compatibility Framework
+2. Mod Configuration Menu
+3. Expansion
+4. Blood Magic Sorcerer
+5. Compatibility Framework
 
 ## Changelog
 
 - 1.0.0.0: First spec implementation. Placeholder icons. Script Extender mechanics. Levels 1-20.
+- Blood Mist now uses Gaseous Form. Subclass progressions are registered for Expansion and Compatibility Framework.
