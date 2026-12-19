@@ -2,7 +2,7 @@
 
 A Baldur's Gate 3 sorcerer subclass. You pay hit points for Metamagic and spell slots, then spend later levels on Blood Arts, Blood Sense, Hemomancer, and Blood Mist.
 
-This workspace is unpacked mod data. It has not been packed or tested in the game or Toolkit.
+This workspace is unpacked mod data. It has not been tested in the game or Toolkit.
 
 ## Scope
 
@@ -39,6 +39,7 @@ These points are BG3 or spec limits. The design was not rewritten to hide them.
 - Icons in this workspace are placeholder PNGs. Toolkit Convert UI Assets or an equivalent DDS pass is still required.
 - `RequiredVersion` 29 is the sample value in the current Script Extender API docs. No extender was installed here to confirm the live version.
 - Compatibility Framework, Community Library, and Expansion `Version64` values were copied from those projects' GitHub `meta.lsx` files. Expansion's GitHub meta may lag the Nexus pak.
+- `meta.lsx` now uses Patch 7 fields: `PublishHandle`, `guid` UUIDs, and dependency `ModuleShortDesc` entries. The subclass UUID and dependency identities are unchanged.
 
 ## Requirements
 
@@ -84,3 +85,4 @@ Do not install mid-save without a backup. Respec after progression changes.
 
 - 1.0.0.0: First spec implementation. Placeholder icons. Script Extender mechanics. Levels 1-20.
 - Blood Mist now uses Gaseous Form. Subclass progressions are registered for Expansion and Compatibility Framework.
+- `meta.lsx` updated for Patch 7 load-order fields. Packed LSF resources keep their region names.
