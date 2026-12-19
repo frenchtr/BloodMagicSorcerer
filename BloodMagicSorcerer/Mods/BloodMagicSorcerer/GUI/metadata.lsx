@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="0" revision="9" build="328" lslib_meta="v1,bswap_guids,lsf_keys_adjacency"/>
+  <region id="config">
+    <node id="config">
+      <children>
+        <node id="entries">
+          <children>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/CC/icons_resources/FT_BloodFrenzyCharge.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="128"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="128"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/CC/icons_resources/FT_BloodMistCharge.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="128"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="128"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/CC/icons_resources/FT_BloodShroudCharge.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="128"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="128"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/ClassIcons/BloodMagicSorcerer.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="300"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="300"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/ClassIcons/hotbar/BloodMagicSorcerer.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="112"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="112"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/ControllerUIIcons/skills_png/FT_BloodAlacrity.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="144"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="144"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/ControllerUIIcons/skills_png/FT_BloodForSorcery.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="144"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="144"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/ControllerUIIcons/skills_png/FT_BloodFrenzy.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="144"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="144"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/ControllerUIIcons/skills_png/FT_BloodMagic.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="144"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="144"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/ControllerUIIcons/skills_png/FT_BloodMist.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="144"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="144"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/ControllerUIIcons/skills_png/FT_BloodPulse.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="144"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="144"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/ControllerUIIcons/skills_png/FT_BloodSacrifice.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="144"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="144"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/ControllerUIIcons/skills_png/FT_BloodSense.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="144"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="144"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/ControllerUIIcons/skills_png/FT_BloodShroud.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="144"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="144"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/ControllerUIIcons/skills_png/FT_BloodSiphon.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="144"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="144"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/ControllerUIIcons/skills_png/FT_BloodSiphonArt.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="144"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="144"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/ControllerUIIcons/skills_png/FT_BloodSpells.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="144"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="144"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/ControllerUIIcons/skills_png/FT_BloodTransfusion.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="144"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="144"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/ControllerUIIcons/skills_png/FT_Hemomancer.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="144"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="144"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/Shared/Resources/FT_BloodFrenzyCharge.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="48"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="48"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/Shared/Resources/FT_BloodMistCharge.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="48"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="48"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/Shared/Resources/FT_BloodShroudCharge.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="48"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="48"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/Tooltips/Icons/FT_BloodAlacrity.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="380"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="380"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/Tooltips/Icons/FT_BloodForSorcery.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="380"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="380"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/Tooltips/Icons/FT_BloodFrenzy.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="380"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="380"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/Tooltips/Icons/FT_BloodMagic.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="380"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="380"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/Tooltips/Icons/FT_BloodMist.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="380"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="380"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/Tooltips/Icons/FT_BloodPulse.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="380"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="380"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/Tooltips/Icons/FT_BloodSacrifice.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="380"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="380"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/Tooltips/Icons/FT_BloodSense.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="380"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="380"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/Tooltips/Icons/FT_BloodShroud.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="380"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="380"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/Tooltips/Icons/FT_BloodSiphon.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="380"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="380"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/Tooltips/Icons/FT_BloodSiphonArt.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="380"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="380"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/Tooltips/Icons/FT_BloodSpells.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="380"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="380"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/Tooltips/Icons/FT_BloodTransfusion.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="380"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="380"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="Assets/Tooltips/Icons/FT_Hemomancer.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="380"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="380"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="AssetsLowRes/ClassIcons/BloodMagicSorcerer.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="300"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="300"/>
+                </node>
+              </children>
+            </node>
+            <node id="Object">
+              <attribute id="MapKey" type="FixedString" value="AssetsLowRes/ClassIcons/hotbar/BloodMagicSorcerer.png"/>
+              <children>
+                <node id="entries">
+                  <attribute id="h" type="int16" value="112"/>
+                  <attribute id="mipcount" type="int8" value="1"/>
+                  <attribute id="w" type="int16" value="112"/>
+                </node>
+              </children>
+            </node>
+          </children>
+        </node>
+      </children>
+    </node>
+  </region>
+</save>

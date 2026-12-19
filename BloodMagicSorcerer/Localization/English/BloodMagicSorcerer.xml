@@ -1,8 +1,72 @@
-<!--
-  You'll want to use Modder's Multitool to generate the contentuid value, by ticking the "Handle" checkbox and hitting Generate
--->
-
-<contentList date="9/3/2023 18:38">
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
   <content contentuid="ha5a895e3ge5efg4654g9c6eg1d01d9c533b2" version="1">Blood Magic</content>
-  <content contentuid="h298714c6gf6a6g4caagac96g2e03001b9b06" version="1">You have learned the forbidden art of manipulating the latent magical energy found in the blood of all living things.</content>
+  <content contentuid="h298714c6gf6a6g4caagac96g2e03001b9b06" version="1">Sorcerers who pay for magic with their own blood. Hit points can replace sorcery points and spell slots, and later arts turn that sacrifice into healing, speed, and slaughter.</content>
+  <content contentuid="h168bbb90g6cd3g4604gb98bgd910e00e5bc6" version="1">Blood Magic</content>
+  <content contentuid="h8c8f83dbga896g4311gb7c4g7ecbda72b4bd" version="1">Blood Magic</content>
+  <content contentuid="h4819ae11g013eg40ffgb5d3gd0de4b1a9d3d" version="1">You may spend hit points instead of sorcery points on Metamagic, at 2 hit points per sorcery point. Blood Sacrifice heals you when a spell reduces a creature to 0 hit points, and while you are below half hit points, Hemomancer hit-point costs are halved.</content>
+  <content contentuid="h469e6e1ag56c9g43a9ga247g78f95d474d3f" version="1">Blood Siphon</content>
+  <content contentuid="ha66e7977g49bag423bgb92bgec9b8c2b8739" version="1">You may pay hit points instead of a spell slot, at 5 hit points per slot level, while still needing an unused slot of that level. As a bonus action you may spend 5 hit points to gain 1 sorcery point, without exceeding your maximum.</content>
+  <content contentuid="h7ffe87cfg8192g42a4g86a7gb29cd9b26e90" version="1">Blood Arts</content>
+  <content contentuid="hc831699eg51eag4928gb8a8g0aa132c6b21d" version="1">Choose two Blood Arts.</content>
+  <content contentuid="hbf8251b0g7d42g45e6g8594ge678ca19bd5e" version="1">Blood Spells</content>
+  <content contentuid="h1b52e096gcc2dg4645g8097ga6a860019955" version="1">Vampiric Touch is added to your spell list. When you cast it with Blood Siphon, its hit point cost is halved.</content>
+  <content contentuid="hdf274877gc71ag4925g927eg581568263aa3" version="1">Extra Blood Art</content>
+  <content contentuid="h2eeb3a58g39f8g4fcbg9e7fg4c34aa15b8b4" version="1">Choose one more Blood Art.</content>
+  <content contentuid="hf1e72990gba28g4662g8db0ga4ec4ed18150" version="1">Blood Sense</content>
+  <content contentuid="h98bfe027g963bg496ag8005ge03f468de06c" version="1">You cannot be surprised by a creature with blood. As an action, you learn how many such creatures are within 18 m.</content>
+  <content contentuid="ha795a6edg6444g453cgb0c9gc39377bf912f" version="1">Hemomancer</content>
+  <content contentuid="h7b0c46e7gf93dg49e1g9be9gce439524976f" version="1">When you cast a spell using Blood Siphon, you may empower it. Damage spells deal extra damage based on spell level. The hit point cost still cannot be reduced.</content>
+  <content contentuid="hd40b5db3g5176g46a9g9915ge581ed461ac3" version="1">Blood Mist</content>
+  <content contentuid="h25e69404g8cd0g4380gbdb4g8ca3949b17fe" version="1">As a bonus action, once per long rest, you become a blood mist as Gaseous Form, resist all damage, and can still cast, for 1 minute.</content>
+  <content contentuid="h94c1c135g4653g41c4g875dg6c0bd20166f2" version="1">Blood Magic</content>
+  <content contentuid="hd7c6bce1g43bdg4e68gb277gc26305e625d0" version="1">Toggle on to spend 2 hit points per sorcery point instead of spending sorcery points on Metamagic. You cannot choose this if it would bring you to 0 hit points.</content>
+  <content contentuid="h7313a30fgd10cg45d5g8272gc4c7b07d07da" version="1">Blood Sacrifice</content>
+  <content contentuid="h48200bccga52cg42bdgbc04g542788faf277" version="1">When you reduce a creature to 0 hit points with a spell, you regain hit points equal to your sorcerer level. While you are below half your hit point maximum, spell-slot hit point costs paid through this subclass are halved, rounded down, minimum 1.</content>
+  <content contentuid="hf3d18810g83b7g43e5ga65fg898814743c6e" version="1">Blood Siphon</content>
+  <content contentuid="h3d18cf8age853g43d6gb402g3825d9cc1d41" version="1">Toggle on to pay 5 hit points per spell slot level instead of spending the slot. You still need an unused slot of that level. The cost cannot be reduced by resistance or immunity, and temporary hit points are not spent. If you cannot pay without reaching 0, the cast fails.</content>
+  <content contentuid="he6e528afgaaabg4252g9840gf33353bcee84" version="1">Blood for Sorcery</content>
+  <content contentuid="ha0664f9dge306g4981g851ega4dca28ea4d7" version="1">Spend 5 hit points to gain 1 sorcery point. You cannot exceed your maximum. Temporary hit points are not spent. This fails if it would bring you to 0 hit points.</content>
+  <content contentuid="h44be7bf7g15c0g428cg9d9ag63f69e1db872" version="1">Blood Pulse</content>
+  <content contentuid="h952afcc9gffb3g464fg9e43g5b2e0c677c3e" version="1">Toggle on. When you cast a damaging spell, you may add damage equal to your sorcerer level. You lose hit points equal to half that amount.</content>
+  <content contentuid="h8325152bg39f5g4676ga00dg08ec65e69e47" version="1">Blood Transfusion</content>
+  <content contentuid="h89d50aaag1c74g414bg912eg27324c21b4a7" version="1">Action, touch. The target regains hit points and you lose the same amount. This cannot reduce you to 0. The spec does not name the amount; this implementation uses your sorcerer level.</content>
+  <content contentuid="h2ab5a8beg2edcg4322gb84bg2d2a72fe535a" version="1">Blood Alacrity</content>
+  <content contentuid="h62337290gb41ag40a0ga809g56fd1bd24605" version="1">Bonus action. Lose hit points equal to your sorcerer level and Dash without provoking opportunity attacks.</content>
+  <content contentuid="h5debc605g5ae8g439ega3e1gf0e7490ff551" version="1">Blood Siphon Art</content>
+  <content contentuid="hae63048egb403g47a0ga8aeg634518029518" version="1">When you kill a creature, regain sorcery points equal to your Charisma modifier, minimum 1.</content>
+  <content contentuid="h36e1935dg88b5g4587gaccbga8ba29fdfc17" version="1">Blood Frenzy</content>
+  <content contentuid="h34446a19g0a6cg4431g891cg3caab1e8cc15" version="1">Toggle on. When you deal spell damage to a creature, you may frenzy until the end of your next turn. Weapon attacks against it have advantage and deal extra damage equal to your Charisma modifier, and you resist nonmagical bludgeoning, piercing, and slashing. Uses equal to Charisma per long rest.</content>
+  <content contentuid="h24a1885eg095bg411dga10fg3c2833bd0342" version="1">Blood Shroud</content>
+  <content contentuid="haaa3c531gf2bdg4958ga68eg00a8bdd3fbb3" version="1">Action, 1 minute. Resist all damage. A creature that starts its turn within 1.5 m takes necrotic damage equal to your sorcerer level. Uses equal to Charisma per long rest.</content>
+  <content contentuid="h0341bec3gd948g4d9dgaa6cg882b8be7ba53" version="1">Blood Spells</content>
+  <content contentuid="he9ec169bgfaf2g4661g89deg8b677c80c003" version="1">Vampiric Touch is added to your spell list. When you cast it with Blood Siphon, its hit point cost is halved.</content>
+  <content contentuid="hf5318f5fgd85fg44acgae4dge423e880feec" version="1">Blood Sense</content>
+  <content contentuid="h88b81d0cge399g4e08gb9f1g6f5e9c37601c" version="1">You cannot be surprised by a creature with blood. The spec does not define which creatures have blood; this implementation treats undead, constructs, elementals, oozes, plants, and ghosts as bloodless.</content>
+  <content contentuid="h22190d32gaaaag4613gbac5g3de5bc8e956c" version="1">Blood Sense</content>
+  <content contentuid="hf4605d9ag2a37g438eg84a7gf9caa25ff5ed" version="1">Learn how many creatures with blood are within 18 m.</content>
+  <content contentuid="h92638bb7g6f8dg4ee4gb2e4ge2a3b7855621" version="1">Hemomancer</content>
+  <content contentuid="he348b1b9g5719g42e6g8a08g3136de07e4a7" version="1">Toggle on. When you cast a spell using Blood Siphon, damage spells deal +1 per spell level at 1st through 3rd, +2 at 4th through 6th, and +3 at 7th through 9th. The hit point cost still cannot be reduced.</content>
+  <content contentuid="h80084a0fga333g40a1g9950g427d81293365" version="1">Blood Mist</content>
+  <content contentuid="hf43e352dg38e2g40ccgac03g7e75057ce320" version="1">Bonus action, once per long rest. For 1 minute you become a blood mist as Gaseous Form, resist all damage, and can still cast.</content>
+  <content contentuid="heaac0f0cgd2f5g4015ga179gc2ee9f434663" version="1">Blood Transfusion</content>
+  <content contentuid="ha9e480e0g56ddg46ffgb3b9gfc95b002c343" version="1">Touch a creature. It regains hit points equal to your sorcerer level, and you lose the same amount. This cannot reduce you to 0.</content>
+  <content contentuid="h53dbca6cgb062g424fg82afgc2e1d1b9f6a1" version="1">Blood Alacrity</content>
+  <content contentuid="ha70b7e0agb809g4223gb7e8g33648a9761dc" version="1">Lose hit points equal to your sorcerer level and Dash without provoking opportunity attacks.</content>
+  <content contentuid="h34c66f17g7789g40ecg8240gb3e1c5edb686" version="1">Blood Shroud</content>
+  <content contentuid="hc128e47fg049bg42dcg8e52g6ccaf0785eb0" version="1">For 1 minute you resist all damage. A creature that starts its turn within 1.5 m takes necrotic damage equal to your sorcerer level.</content>
+  <content contentuid="h2a20292fg93e9g4b4cg9bd4g6d62b480e584" version="1">Blood Mist</content>
+  <content contentuid="h32798b0agdb81g4f09gaa2cg63343b46c991" version="1">For 1 minute you become a blood mist as Gaseous Form, resist all damage, and can still cast.</content>
+  <content contentuid="h00771244g0db0g490dg8e3fg5cf72b14d67b" version="1">Blood Frenzy</content>
+  <content contentuid="hd771b416g04c7g4c19g9fe4gbbc84ad1d716" version="1">Weapon attacks against the marked creature have advantage and deal extra damage equal to your Charisma modifier. You resist nonmagical bludgeoning, piercing, and slashing.</content>
+  <content contentuid="hc329f019g3afag450bgb635gcca207e34fb9" version="1">Blood Shroud</content>
+  <content contentuid="hd3c24c4cge4c5g4423g9951g31200da11b78" version="1">You resist all damage. Creatures that start their turn within 1.5 m take necrotic damage equal to your sorcerer level.</content>
+  <content contentuid="hb45ecc24gf1a5g4450g86c7ga9ffb5ed3cba" version="1">Blood Mist</content>
+  <content contentuid="h606e7dfbg582cg4f2eg8d42gf046c348f5de" version="1">You are a blood mist as Gaseous Form. You resist all damage and can still cast.</content>
+  <content contentuid="h55c90556g5359g4c8cg864fg46be7e5d437c" version="1">Blood Frenzy</content>
+  <content contentuid="hc19f82a1g2141g47c2ga9f9g63a06d0e504b" version="1">Uses of Blood Frenzy remaining.</content>
+  <content contentuid="h859e9e7bg84bbg458dga3deg0f01a5d8ba1e" version="1">Blood Shroud</content>
+  <content contentuid="h86305beeg62b7g4c91ga9e1g6f59066710b8" version="1">Uses of Blood Shroud remaining.</content>
+  <content contentuid="h456cc830g13cfg44eaga3b3gad32fb066f9d" version="1">Blood Mist</content>
+  <content contentuid="hfbc6bd27g521bg4aabg9fc6gcbc2af5446c9" version="1">Uses of Blood Mist remaining.</content>
 </contentList>

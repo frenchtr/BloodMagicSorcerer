@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="0" revision="9" build="328" />
+  <region id="ProgressionDescriptions">
+    <node id="root">
+      <children>
+        <node id="ProgressionDescription">
+          <attribute id="Description" type="TranslatedString" handle="h4819ae11g013eg40ffgb5d3gd0de4b1a9d3d" version="1"/>
+          <attribute id="DisplayName" type="TranslatedString" handle="h8c8f83dbga896g4311gb7c4g7ecbda72b4bd" version="1"/>
+          <attribute id="ProgressionTableId" type="guid" value="92b891f5-f20e-49ee-bbc5-6fddf5cca50e"/>
+          <attribute id="Type" type="FixedString" value="BloodMagicSorcerer"/>
+          <attribute id="UUID" type="guid" value="6426ac52-c198-47ef-b0f1-8450b8b063e0"/>
+        </node>
+        <node id="ProgressionDescription">
+          <attribute id="Description" type="TranslatedString" handle="ha66e7977g49bag423bgb92bgec9b8c2b8739" version="1"/>
+          <attribute id="DisplayName" type="TranslatedString" handle="h469e6e1ag56c9g43a9ga247g78f95d474d3f" version="1"/>
+          <attribute id="ProgressionTableId" type="guid" value="92b891f5-f20e-49ee-bbc5-6fddf5cca50e"/>
+          <attribute id="Type" type="FixedString" value="BloodMagicSorcerer"/>
+          <attribute id="UUID" type="guid" value="90a3343d-88da-4b9a-8edb-86e95add242f"/>
+        </node>
+        <node id="ProgressionDescription">
+          <attribute id="Description" type="TranslatedString" handle="hc831699eg51eag4928gb8a8g0aa132c6b21d" version="1"/>
+          <attribute id="DisplayName" type="TranslatedString" handle="h7ffe87cfg8192g42a4g86a7gb29cd9b26e90" version="1"/>
+          <attribute id="SelectorId" type="FixedString" value="FT_BloodArts"/>
+          <attribute id="UUID" type="guid" value="00e94be7-2b10-4585-a859-2f45a63b6458"/>
+        </node>
+        <node id="ProgressionDescription">
+          <attribute id="Description" type="TranslatedString" handle="h1b52e096gcc2dg4645g8097ga6a860019955" version="1"/>
+          <attribute id="DisplayName" type="TranslatedString" handle="hbf8251b0g7d42g45e6g8594ge678ca19bd5e" version="1"/>
+          <attribute id="ProgressionTableId" type="guid" value="92b891f5-f20e-49ee-bbc5-6fddf5cca50e"/>
+          <attribute id="Type" type="FixedString" value="BloodMagicSorcerer"/>
+          <attribute id="UUID" type="guid" value="d766702f-6006-4d59-a6ac-17585531a93c"/>
+        </node>
+        <node id="ProgressionDescription">
+          <attribute id="Description" type="TranslatedString" handle="h2eeb3a58g39f8g4fcbg9e7fg4c34aa15b8b4" version="1"/>
+          <attribute id="DisplayName" type="TranslatedString" handle="hdf274877gc71ag4925g927eg581568263aa3" version="1"/>
+          <attribute id="SelectorId" type="FixedString" value="FT_BloodArts14"/>
+          <attribute id="UUID" type="guid" value="b30f6201-460e-4ca9-b098-8627e039ad3b"/>
+        </node>
+        <node id="ProgressionDescription">
+          <attribute id="Description" type="TranslatedString" handle="h98bfe027g963bg496ag8005ge03f468de06c" version="1"/>
+          <attribute id="DisplayName" type="TranslatedString" handle="hf1e72990gba28g4662g8db0ga4ec4ed18150" version="1"/>
+          <attribute id="ProgressionTableId" type="guid" value="92b891f5-f20e-49ee-bbc5-6fddf5cca50e"/>
+          <attribute id="Type" type="FixedString" value="BloodMagicSorcerer"/>
+          <attribute id="UUID" type="guid" value="a7b79164-9919-4740-976e-3fa771cb524c"/>
+        </node>
+        <node id="ProgressionDescription">
+          <attribute id="Description" type="TranslatedString" handle="h7b0c46e7gf93dg49e1g9be9gce439524976f" version="1"/>
+          <attribute id="DisplayName" type="TranslatedString" handle="ha795a6edg6444g453cgb0c9gc39377bf912f" version="1"/>
+          <attribute id="ProgressionTableId" type="guid" value="92b891f5-f20e-49ee-bbc5-6fddf5cca50e"/>
+          <attribute id="Type" type="FixedString" value="BloodMagicSorcerer"/>
+          <attribute id="UUID" type="guid" value="d434be07-7ca2-48ba-9618-a03e0b85ebe2"/>
+        </node>
+        <node id="ProgressionDescription">
+          <attribute id="Description" type="TranslatedString" handle="h25e69404g8cd0g4380gbdb4g8ca3949b17fe" version="1"/>
+          <attribute id="DisplayName" type="TranslatedString" handle="hd40b5db3g5176g46a9g9915ge581ed461ac3" version="1"/>
+          <attribute id="ProgressionTableId" type="guid" value="92b891f5-f20e-49ee-bbc5-6fddf5cca50e"/>
+          <attribute id="Type" type="FixedString" value="BloodMagicSorcerer"/>
+          <attribute id="UUID" type="guid" value="14092f5a-1b60-4644-9cf7-ca7a0122f0c4"/>
+        </node>
+      </children>
+    </node>
+  </region>
+</save>
